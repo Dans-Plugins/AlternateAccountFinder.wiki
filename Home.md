@@ -4,7 +4,7 @@
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/FAQ)
-- [Major Version Changes (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Major-Version-Changes)
+- [Major Version Changes](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/AlternateAccountFinder/releases)
 
 ## Project Planning
