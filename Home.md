@@ -1,6 +1,6 @@
 # Alternate Account Finder Wiki
 ## Useful Links For Server Owners and Players
-- [What is Alternate Account Finder? (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/What-is-this%3F)
+- [What is Alternate Account Finder?](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/What-is-this%3F)
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/FAQ)
