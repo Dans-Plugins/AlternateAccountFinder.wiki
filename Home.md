@@ -8,7 +8,7 @@
 - [Releases](https://github.com/dmccoystephenson/AlternateAccountFinder/releases)
 
 ## Project Planning
-- [Notes for Developers (coming soon)](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Developer-Notes)
+- [Notes for Developers](https://github.com/dmccoystephenson/AlternateAccountFinder/wiki/Developer-Notes)
 - [Known Bugs](https://github.com/dmccoystephenson/AlternateAccountFinder/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 - [Planned Features](https://github.com/dmccoystephenson/AlternateAccountFinder/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
 - [Planned Improvements](https://github.com/dmccoystephenson/AlternateAccountFinder/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
